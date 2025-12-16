@@ -1,0 +1,17 @@
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\bin\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.exe
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\bin\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.deps.json
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\bin\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.runtimeconfig.json
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\bin\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.dll
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\bin\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.pdb
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.csproj.AssemblyReference.cache
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.AssemblyInfoInputs.cache
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.AssemblyInfo.cs
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.csproj.CoreCompileInputs.cache
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\DataStru.EEAF8B67.Up2Date
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.dll
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\refint\DataStructuresAndAlgorithms_InCSharp.dll
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.pdb
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\DataStructuresAndAlgorithms_InCSharp.genruntimeconfig.cache
+C:\Users\kevin\Downloads\proyectoFinalCS-master\proyectoFinal_Csharp\obj\Debug\net8.0\ref\DataStructuresAndAlgorithms_InCSharp.dll
